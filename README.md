@@ -13,7 +13,7 @@ A desktop Gym Management System built with **Python**, **Tkinter** (GUI), and **
 
 ## Requirements
 - Python 3.8+
-- Tkinter (bundled with most Python installs — on Linux you may need `sudo apt install python3-tk`)
+- Tkinter (bundled with most Python installs )
 - (Optional, for the Reports charts) `matplotlib`
 
 ## Setup
@@ -85,5 +85,3 @@ MEMBERSHIP_PLANS = {
 ## Notes
 - Built entirely with the Python standard library (`tkinter`, `sqlite3`, `hashlib`) — only
   the Reports screen needs the optional `matplotlib` package.
-- The database file lives next to the script, so it works no matter which folder you run
-  `python main.py` from.
